@@ -82,7 +82,8 @@ Nesse caso a minha **imagem** se chama **recon**.
 `docker build -t recon . `
 
 ## Usando a imagem
-docker run -ti --rm recon bash
+`docker run -ti --rm recon bash`
+
 ## Video
 
 [![asciicast](https://asciinema.org/a/146170.png)](https://asciinema.org/a/146170)
