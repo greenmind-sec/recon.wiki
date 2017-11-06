@@ -49,3 +49,4 @@ Podemos usar a maquina hello world para ajudar a testar se o Docker foi instalad
 `sudo docker run hello-world`
 
 ## Video
+[![asciicast](https://asciinema.org/a/146158.png)](https://asciinema.org/a/146158)
